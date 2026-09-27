@@ -1,0 +1,5 @@
+numpy
+matplotlib
+astropy
+scipy
+# PyXspec is supplied by HEASoft/XSPEC, not PyPI.
