@@ -1,6 +1,12 @@
-<p align="center"><img src="assets/banner.svg" alt="PyXspec MCMC Explorer cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="PyXspec MCMC Explorer · Inspect spectral chains, posterior distributions, and parameter diagnostics.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # PyXspec MCMC Explorer
+
+[PyXspec MCMC Explorer cover](assets/banner.svg)
 
 [![Quality checks](https://github.com/varunastronomy/pyxspec-mcmc-explorer/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/pyxspec-mcmc-explorer/actions/workflows/quality-checks.yml)
 
